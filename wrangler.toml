@@ -1,0 +1,9 @@
+name = "agora-token-worker"
+main = "src/index.js"
+compatibility_date = "2025-07-31"
+compatibility_flags = ["nodejs_compat"]
+type = "service"
+
+[env.production]
+# Set these in Cloudflare Dashboard
+vars = { }
